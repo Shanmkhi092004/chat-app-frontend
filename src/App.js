@@ -3,7 +3,7 @@ import io from "socket.io-client";
 import { useState } from "react";
 import Chat from "./Chat";
 
- const socket = io.connect("https://react-chat-app-backend-alae.onrender.com");
+ const socket = io.connect("https://chat-app-backend-km8p.onrender.com");
 // const socket = io.connect("http://localhost:3001");
 
 
